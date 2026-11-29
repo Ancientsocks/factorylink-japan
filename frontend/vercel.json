@@ -2,11 +2,11 @@
   "rewrites": [
     {
       "source": "/api/:path*",
-      "destination": "https://factorylink-ancientsocks-api.onrender.com/api/:path*"
+      "destination": "https://factorylink-japan.vercel.app/api/:path*"
     },
     {
       "source": "/health",
-      "destination": "https://factorylink-ancientsocks-api.onrender.com/health"
+      "destination": "https://factorylink-japan.vercel.app/health"
     },
     {
       "source": "/((?!api/|health).*)",
